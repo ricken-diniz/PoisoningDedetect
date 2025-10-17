@@ -1,0 +1,11 @@
+# Arquivo baseado em: vsls:/requirements.txt
+# Requirements específicos para teste do LIME
+
+torch
+torchvision
+matplotlib
+numpy
+pillow
+lime
+scikit-image
+scikit-learn
