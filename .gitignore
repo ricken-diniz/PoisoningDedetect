@@ -1,5 +1,37 @@
-venv
-data
-__pycache__
-model.pt
-model.pth
+# Dados e modelos treinados
+data/
+models/
+models_fed/
+results/
+results_fed/
+test_models/
+test_results/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# PyTorch
+*.pt
+*.pth
+
+# Imagens temporárias (manter exemplos)
+*.png
+*.jpg
+*.jpeg
+!mnist_example.png
+!lime_result.png
+
+# Sistema
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs
+*.log
